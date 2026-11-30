@@ -1,0 +1,17 @@
+{
+  "checks": {
+    "900 orders": true,
+    "24 resellers": true,
+    "unique order IDs": true,
+    "reseller foreign keys": true,
+    "positive quantity": true,
+    "positive price": true,
+    "five categories": true,
+    "no blank order fields": true
+  },
+  "passed": 8,
+  "total": 8,
+  "dataset": "synthetic",
+  "orders": 900,
+  "resellers": 24
+}
