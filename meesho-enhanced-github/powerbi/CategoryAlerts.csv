@@ -1,0 +1,16 @@
+month,month_start,category,revenue,n_orders,previous_revenue,mom_pct,alert,draft_status
+April,2026-04-01,Ethnic Wear,104520.77,64,,,no_prior_month,Not drafted
+April,2026-04-01,Western Wear,113866.15,79,,,no_prior_month,Not drafted
+April,2026-04-01,Kids Wear,59847.27,55,,,no_prior_month,Not drafted
+April,2026-04-01,Home & Kitchen,100446.23,53,,,no_prior_month,Not drafted
+April,2026-04-01,Beauty & Personal Care,40737.01,49,,,no_prior_month,Not drafted
+May,2026-05-01,Ethnic Wear,185107.61,104,104520.77,77.1,flagged,Held for approval
+May,2026-05-01,Western Wear,86998.18,64,113866.15,-23.6,flagged,Held for approval
+May,2026-05-01,Kids Wear,45793.78,47,59847.27,-23.48,flagged,Held for approval
+May,2026-05-01,Home & Kitchen,91152.57,44,100446.23,-9.25,flagged,Suppressed
+May,2026-05-01,Beauty & Personal Care,35542.11,41,40737.01,-12.75,flagged,Suppressed
+June,2026-06-01,Ethnic Wear,76371.53,52,185107.61,-58.74,flagged,Held for approval
+June,2026-06-01,Western Wear,97415.64,66,86998.18,11.97,flagged,Suppressed
+June,2026-06-01,Kids Wear,56737.78,57,45793.78,23.9,flagged,Held for approval
+June,2026-06-01,Home & Kitchen,129971.22,73,91152.57,42.59,flagged,Held for approval
+June,2026-06-01,Beauty & Personal Care,37559.07,52,35542.11,5.67,not_flagged,Not drafted

@@ -1,0 +1,37 @@
+{
+  "run_month": "May",
+  "validation_status": "valid",
+  "validation_errors": [],
+  "flagged_categories": [
+    {
+      "category": "Ethnic Wear",
+      "mom_pct": 77.1,
+      "previous_revenue": 104520.77,
+      "current_revenue": 185107.61,
+      "drafted": true,
+      "message": "Ethnic Wear: May revenue changed by 77.1% versus April. Verified revenue moved from INR 104520.77 to INR 185107.61. Next step: review the category's reseller activity, assortment, and order mix. Any explanation for the change should be treated as a hypothesis unless supported by additional data. Draft only; human approval is required before sending."
+    },
+    {
+      "category": "Western Wear",
+      "mom_pct": -23.6,
+      "previous_revenue": 113866.15,
+      "current_revenue": 86998.18,
+      "drafted": true,
+      "message": "Western Wear: May revenue changed by -23.6% versus April. Verified revenue moved from INR 113866.15 to INR 86998.18. Next step: review the category's reseller activity, assortment, and order mix. Any explanation for the change should be treated as a hypothesis unless supported by additional data. Draft only; human approval is required before sending."
+    },
+    {
+      "category": "Kids Wear",
+      "mom_pct": -23.48,
+      "previous_revenue": 59847.27,
+      "current_revenue": 45793.78,
+      "drafted": true,
+      "message": "Kids Wear: May revenue changed by -23.48% versus April. Verified revenue moved from INR 59847.27 to INR 45793.78. Next step: review the category's reseller activity, assortment, and order mix. Any explanation for the change should be treated as a hypothesis unless supported by additional data. Draft only; human approval is required before sending."
+    }
+  ],
+  "suppressed_categories": [
+    "Beauty & Personal Care",
+    "Home & Kitchen"
+  ],
+  "escalated_categories": [],
+  "action_taken": "drafted_and_held_for_approval"
+}

@@ -1,0 +1,4 @@
+month,validation_status,action,errors
+May,valid,drafted_and_held_for_approval,
+June,valid,drafted_and_held_for_approval,
+July,invalid,hard_stop,line 3: negative revenue (-4200.0) for category=Western Wear; line 4: missing category (month=July); line 6: missing revenue (category=Home & Kitchen)
